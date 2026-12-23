@@ -102,30 +102,23 @@ PRODUCT_PACKAGES += \
     Chrome64 \
     DeskClockGoogle \
     Drive \
-    Gemini \
-    Gmail2 \
     GoogleContacts \
     GoogleLocationHistory \
     LatinImeGoogle \
-    Maps \
-    Photos \
     SpeechServicesByGoogle \
     TrichromeLibrary64 \
     WebViewGoogle64 \
-    YouTube \
     talkback \
     AndroidAutoStub \
     ConfigUpdater \
     CrossDeviceServices \
     FamilyLinkParentalControls \
-    FilesGoogle \
     GWP \
     AndroidPlatformServices \
     GoogleDialer \
     GooglePartnerSetup \
     GoogleRestore \
     Messages \
-    PersonalSafety \
     Phonesky \
     Turbo \
     Velvet \
@@ -135,3 +128,9 @@ PRODUCT_PACKAGES += \
     GoogleServicesFramework \
     SetupWizard \
     com.google.android.dialer.support
+
+TARGET_USE_FILES ?= false
+ifeq ($(TARGET_USE_FILES),true)
+PRODUCT_PACKAGES += \
+    FilesGoogle
+endif
