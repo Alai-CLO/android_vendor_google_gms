@@ -97,7 +97,6 @@ PRODUCT_PACKAGES += \
     com.google.android.gmssystem.prodvic \
     GoogleExtShared \
     GooglePrintRecommendationService \
-    GooglePackageInstaller \
     CalculatorGoogle \
     CalendarGoogle \
     Chrome64 \
