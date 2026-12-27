@@ -126,7 +126,6 @@ PRODUCT_PACKAGES += \
     EmergencyInfoGms \
     GoogleFeedback \
     GoogleServicesFramework \
-    SetupWizard \
     com.google.android.dialer.support
 
 TARGET_USE_FILES ?= false
