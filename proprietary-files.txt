@@ -1,5 +1,4 @@
 product/apex/com.google.android.gmssystem.prodvic.apex;APPS=PrebuiltGmsCoreVic;OVERRIDES=NetworkRecommendation,StatementService;PRESIGNED
-product/app/CalculatorGoogle/CalculatorGoogle.apk;OVERRIDES=Calculator,ExactCalculator;PRESIGNED
 product/app/CalendarGoogle/CalendarGoogle.apk;OVERRIDES=Calendar;PRESIGNED
 product/app/Chrome64/Chrome64.apk;OVERRIDES=Browser,Browser2;PRESIGNED
 product/app/DeskClockGoogle/DeskClockGoogle.apk;OVERRIDES=DeskClock;PRESIGNED

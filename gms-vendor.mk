@@ -96,7 +96,6 @@ PRODUCT_PACKAGES += \
     com.google.android.gmssystem.prodvic \
     GoogleExtShared \
     GooglePrintRecommendationService \
-    CalculatorGoogle \
     CalendarGoogle \
     Chrome64 \
     DeskClockGoogle \
